@@ -1,6 +1,13 @@
 {
- "actualizado": "2027-01-01",
+ "actualizado": "2027-01-02",
  "ediciones": [
+  {
+   "numero": 58,
+   "fecha": "2027-01-02",
+   "etiqueta": "sáb 2 ene 2027",
+   "pdf": "ediciones/2027-01-02.pdf",
+   "portada": "portadas/2027-01-02.jpg"
+  },
   {
    "numero": 57,
    "fecha": "2027-01-01",
